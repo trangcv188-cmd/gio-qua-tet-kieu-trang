@@ -1580,9 +1580,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -1621,9 +1621,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -1679,9 +1679,9 @@
           <span>🎁 Set Quà 15 món cao cấp đầy đặn:</span>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -1731,9 +1731,9 @@
           <span>🎁 Giỏ Quà Thuyền Vàng Cát Tường 9 món cao cấp:</span>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -1784,9 +1784,9 @@
           <span>🎁 Giỏ Quà Xuân Tài Lộc 10 món đầy đặn:</span>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -1835,9 +1835,9 @@
           <span>🎁 Giỏ Quà Tết Phú Quý 12 món đầy đặn:</span>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -1887,9 +1887,9 @@
           <span>🎁 Giỏ Quà Tài Lộc Phú Quý 11 món đầy đặn:</span>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -1946,9 +1946,9 @@
           <span>🎁 Set Quà Hộp Mica Trong Suốt 3 Hũ Đặc Sản (500gr/hũ):</span>
         </div>
         <div class="space-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-start gap-2 text-stone-800 bg-stone-50/70 p-2.5 rounded-xl border border-stone-200/60">
-              <span class="text-sm leading-snug flex-shrink-0">${item.icon}</span>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2.5 text-stone-800 bg-stone-50/70 p-2.5 rounded-xl border border-stone-200/60">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <div class="text-xs sm:text-sm leading-relaxed">
                 <strong class="text-tet-darkred font-bold">${item.name}:</strong>
                 <span class="text-stone-700">${item.desc}</span>
@@ -1998,9 +1998,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2051,9 +2051,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2101,9 +2101,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2151,9 +2151,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2203,9 +2203,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2256,9 +2256,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2308,9 +2308,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2358,9 +2358,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2410,9 +2410,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
@@ -2465,9 +2465,9 @@
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5">
-          ${ingredients.map(item => `
-            <div class="flex items-center gap-2 text-stone-800">
-              <i class="fa-solid fa-check text-tet-red text-sm font-bold flex-shrink-0"></i>
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
               <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
             </div>
           `).join('')}
