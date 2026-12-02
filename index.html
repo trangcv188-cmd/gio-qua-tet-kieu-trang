@@ -152,8 +152,15 @@
           <div class="absolute left-0 top-full pt-1 w-72 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 shadow-2xl">
             <div class="bg-white rounded-2xl border border-stone-200/90 py-2 shadow-xl ring-1 ring-black/5 overflow-hidden">
               <div class="px-4 py-2 text-[10px] font-bold text-stone-400 uppercase tracking-wider border-b border-stone-100 bg-stone-50/50">
-                7 Mẫu Giỏ Quà Bình Dân (Dưới 600K)
+                8 Mẫu Giỏ Quà Bình Dân (Dưới 600K)
               </div>
+              <a href="#product-bd8" onclick="goToProduct('bd8')" class="flex items-center gap-3 px-4 py-3 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
+                <img src="images/bd8-tan-xuan-van-phuc.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
+                <div>
+                  <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">TÂN XUÂN VẠN PHÚC (BD8)</div>
+                  <div class="text-[11px] text-tet-red font-semibold mt-0.5">299.000đ <span class="text-stone-400 font-normal">| Sỉ 279K</span></div>
+                </div>
+              </a>
               <a href="#product-bd3" onclick="goToProduct('bd3')" class="flex items-center gap-3 px-4 py-3 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
                 <img src="images/bd3-xuan-tai-loc.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
                 <div>
@@ -390,7 +397,36 @@
     <!-- DANH SÁCH GIỎ QUÀ GRID (TRÌNH BÀY GỌN GÀNG, CHUẨN CATALOGUE) -->
     <div id="product-grid" class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
 
-      <!-- SP 1: XUÂN TÀI LỘC (MÃ BD3) -->
+      <!-- SP 1: TÂN XUÂN VẠN PHÚC (MÃ BD8) -->
+      <div id="product-bd8" onclick="openModalBD8()" class="product-card bg-white rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group cursor-pointer" data-category="duoi-600k">
+        <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
+          <img src="images/bd8-tan-xuan-van-phuc.jpg" alt="TÂN XUÂN VẠN PHÚC - Mã BD8" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+          <!-- Nhãn Mới & Mã SP trên góc trái -->
+          <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
+            <span class="bg-red-700 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow">Mới</span>
+            <span class="bg-amber-400 text-tet-darkred text-[10px] font-extrabold px-2 py-0.5 rounded shadow">Mã BD8</span>
+          </div>
+          <!-- Badge 5 ảnh -->
+          <span class="absolute bottom-2 right-2 bg-stone-900/80 backdrop-blur-sm text-white text-[10px] font-medium px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
+            <i class="fa-solid fa-images text-amber-300"></i> 5 ảnh
+          </span>
+        </div>
+        <div class="p-3.5 sm:p-4 text-center flex-1 flex flex-col justify-between bg-white">
+          <h3 class="font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-tet-red transition leading-snug">
+            TÂN XUÂN VẠN PHÚC
+          </h3>
+          <div class="mt-2.5 pt-2 border-t border-stone-100 space-y-1">
+            <div class="text-xs text-stone-600">
+              Giá lẻ: <strong class="text-stone-900 font-bold text-xs sm:text-sm">299.000đ</strong>
+            </div>
+            <div class="text-xs font-bold text-tet-red">
+              Giá sỉ: <span class="text-sm sm:text-base font-extrabold">279.000đ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 2: XUÂN TÀI LỘC (MÃ BD3) -->
       <div id="product-bd3" onclick="openModalBD3()" class="product-card bg-white rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group cursor-pointer" data-category="duoi-600k">
         <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
           <img src="images/bd3-xuan-tai-loc.jpg" alt="XUÂN TÀI LỘC - Mã BD3" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
@@ -1861,6 +1897,68 @@
         <div class="mt-3.5 pt-2.5 border-t border-stone-200/80 text-xs text-stone-600 flex items-center gap-1.5 font-medium">
           <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
           <span>🪭 Kèm phụ kiện trang trí Tết 🌸</span>
+        </div>
+      `;
+
+      renderModalThumbnails();
+      document.getElementById('product-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Hàm mở chi tiết Hộp Quà Tân Xuân Vạn Phúc (Mã: BD8)
+    function openModalBD8() {
+      currentModalImages = [
+        'images/bd8-tan-xuan-van-phuc.jpg',
+        'images/bd8-detail-1.jpg',
+        'images/bd8-detail-2.jpg',
+        'images/bd8-detail-3.jpg',
+        'images/bd8-detail-4.jpg'
+      ];
+      currentImgIndex = 0;
+
+      document.getElementById('modal-code-badge').innerText = 'Mã BD8';
+      document.getElementById('modal-code-badge').className = 'bg-amber-400 text-tet-darkred text-[11px] font-extrabold px-2.5 py-0.5 rounded shadow-sm';
+      document.getElementById('modal-title').innerText = 'TÂN XUÂN VẠN PHÚC (MÃ BD8)';
+      document.getElementById('modal-price-retail').innerText = '299.000đ';
+      document.getElementById('modal-price-wholesale').innerText = '279.000đ';
+
+      const ingredients = [
+        {
+          icon: '1️⃣',
+          name: 'Khô gà lá chanh',
+          desc: 'Sợi gà dai ngọt, đậm đà gia vị, thơm lừng mùi lá chanh – mồi bén cho những buổi tụ họp đầu năm.'
+        },
+        {
+          icon: '2️⃣',
+          name: 'Khô heo cháy tỏi',
+          desc: 'Thơm nức mũi, cay nhẹ kích thích vị giác, nhâm nhi lai rai cực cuốn.'
+        },
+        {
+          icon: '3️⃣',
+          name: 'Táo đỏ Tân Cương',
+          desc: 'Quả to, thịt dày, ngọt thanh tự nhiên – món quà sức khỏe ý nghĩa cho ông bà, cha mẹ.'
+        }
+      ];
+
+      const listContainer = document.getElementById('modal-ingredients-list');
+      listContainer.innerHTML = `
+        <div class="mb-3 text-xs font-bold text-amber-900 bg-amber-50 px-2.5 py-1.5 rounded-lg border border-amber-200/70 flex items-center gap-1.5">
+          <span>🎁 Set Quà Hộp Mica Trong Suốt 3 Hũ Đặc Sản Cao Cấp:</span>
+        </div>
+        <div class="space-y-2.5">
+          ${ingredients.map(item => `
+            <div class="flex items-start gap-2 text-stone-800 bg-stone-50/70 p-2.5 rounded-xl border border-stone-200/60">
+              <span class="text-sm leading-snug flex-shrink-0">${item.icon}</span>
+              <div class="text-xs sm:text-sm leading-relaxed">
+                <strong class="text-tet-darkred font-bold">${item.name}:</strong>
+                <span class="text-stone-700">${item.desc}</span>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-stone-200/80 text-xs text-stone-600 flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
+          <span>🌸 Kèm hộp mica quai xách sang trọng, nơ ruy băng đỏ & phụ kiện trang trí Tết 2027 🌸</span>
         </div>
       `;
 
