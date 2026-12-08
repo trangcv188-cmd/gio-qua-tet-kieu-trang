@@ -246,8 +246,15 @@
           <div class="absolute left-0 top-full pt-1 w-80 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 shadow-2xl">
             <div class="bg-white rounded-2xl border border-stone-200/90 py-2 shadow-xl ring-1 ring-black/5 overflow-hidden max-h-96 overflow-y-auto">
               <div class="px-4 py-2 text-[10px] font-bold text-stone-400 uppercase tracking-wider border-b border-stone-100 bg-stone-50/50">
-                8 Mẫu Giỏ Quà Sang Trọng (600K - 1TR)
+                9 Mẫu Giỏ Quà Sang Trọng (600K - 1TR)
               </div>
+              <a href="#product-st9" onclick="goToProduct('st9')" class="flex items-center gap-3 px-4 py-2.5 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
+                <img src="images/st9-xuan-tan-phat.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
+                <div>
+                  <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">XUÂN TẤN PHÁT (ST9)</div>
+                  <div class="text-[11px] text-tet-red font-semibold mt-0.5">619.000đ <span class="text-stone-400 font-normal">| Sỉ 599K</span></div>
+                </div>
+              </a>
               <a href="#product-st1" onclick="goToProduct('st1')" class="flex items-center gap-3 px-4 py-2.5 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
                 <img src="images/st1-ma-dao-thanh-cong.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
                 <div>
@@ -739,6 +746,34 @@
             </div>
             <div class="text-xs font-bold text-tet-red">
               Giá sỉ: <span class="text-sm sm:text-base font-extrabold">529.000đ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ST9: XUÂN TẤN PHÁT -->
+      <div id="product-st9" onclick="openModalST9()" class="product-card bg-white rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group cursor-pointer" data-category="600k-1200k">
+        <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
+          <img src="images/st9-xuan-tan-phat.jpg" alt="XUÂN TẤN PHÁT - Mã ST9" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+          <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
+            <span class="bg-red-700 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow">Mới</span>
+            <span class="bg-amber-400 text-tet-darkred text-[10px] font-extrabold px-2 py-0.5 rounded shadow">Mã ST9</span>
+          </div>
+          <!-- Badge 7 góc chụp -->
+          <span class="absolute bottom-2 right-2 bg-stone-900/80 backdrop-blur-sm text-white text-[10px] font-medium px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
+            <i class="fa-solid fa-images text-amber-300"></i> 7 ảnh
+          </span>
+        </div>
+        <div class="p-3.5 sm:p-4 text-center flex-1 flex flex-col justify-between bg-white">
+          <h3 class="font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-tet-red transition leading-snug">
+            XUÂN TẤN PHÁT
+          </h3>
+          <div class="mt-2.5 pt-2 border-t border-stone-100 space-y-1">
+            <div class="text-xs text-stone-600">
+              Giá lẻ: <strong class="text-stone-900 font-bold text-xs sm:text-sm">619.000đ</strong>
+            </div>
+            <div class="text-xs font-bold text-tet-red">
+              Giá sỉ: <span class="text-sm sm:text-base font-extrabold">599.000đ</span>
             </div>
           </div>
         </div>
@@ -2266,7 +2301,59 @@
       document.body.style.overflow = 'hidden';
     }
 
-    // ==================== DANH SÁCH MODAL GIỎ QUÀ SANG TRỌNG (ST1 - ST7) ====================
+    // ==================== DANH SÁCH MODAL GIỎ QUÀ SANG TRỌNG (ST1 - ST9) ====================
+
+    // Hàm mở chi tiết Hộp Quà Xuân Tấn Phát (Mã: ST9)
+    function openModalST9() {
+      currentModalImages = [
+        'images/st9-xuan-tan-phat.jpg',
+        'images/st9-detail-1.jpg',
+        'images/st9-detail-2.jpg',
+        'images/st9-detail-3.jpg',
+        'images/st9-detail-4.jpg',
+        'images/st9-detail-5.jpg',
+        'images/st9-detail-6.jpg'
+      ];
+      currentImgIndex = 0;
+
+      document.getElementById('modal-code-badge').innerText = 'Mã ST9';
+      document.getElementById('modal-code-badge').className = 'bg-amber-400 text-tet-darkred text-[11px] font-extrabold px-2.5 py-0.5 rounded shadow-sm';
+      document.getElementById('modal-title').innerText = 'XUÂN TẤN PHÁT (MÃ ST9)';
+      document.getElementById('modal-price-retail').innerText = '619.000đ';
+      document.getElementById('modal-price-wholesale').innerText = '599.000đ';
+
+      const ingredients = [
+        'Chai Rượu Moravia',
+        'Hộp bánh thiếc Richy',
+        'Hộp Táo Đỏ',
+        'Hộp CF Maison',
+        'Hũ mít sấy',
+        'Hộp bánh Cookies kẹp Socola'
+      ];
+
+      const listContainer = document.getElementById('modal-ingredients-list');
+      listContainer.innerHTML = `
+        <div class="mb-2.5 text-xs font-bold text-amber-900 bg-amber-50 px-2.5 py-1.5 rounded-lg border border-amber-200/70 flex items-center gap-1.5">
+          <span>🎁 Hộp Quà Linh Dương 2027 Ép Kim Sang Trọng (6 món):</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
+              <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-stone-200/80 text-xs text-stone-600 flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
+          <span>🌸 Kèm hộp cứng + túi xách ép kim 2027 & phụ kiện trang trí 🌸</span>
+        </div>
+      `;
+
+      renderModalThumbnails();
+      document.getElementById('product-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
 
     // Hàm mở chi tiết Giỏ Quà Mã Đáo Thành Công (Mã: ST1)
     function openModalST1() {
