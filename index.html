@@ -132,42 +132,50 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* TỐI ƯU BỘ LỌC DẠNG XỔ XUỐNG GỌN GÀNG TRÊN ĐIỆN THOẠI */
-    @media (max-width: 767.98px) {
-      #advanced-filter-panel[data-mobile-open=""] #advanced-filter-body {
-        display: none;
-      }
-      #advanced-filter-panel:not([data-mobile-open=""]) #advanced-filter-body {
-        display: block;
-        animation: mobileDropIn 0.18s ease-out;
-      }
-      #advanced-filter-panel[data-mobile-open="price"] #filter-sec-right-col {
-        display: none;
-      }
-      #advanced-filter-panel[data-mobile-open="alcohol"] #filter-sec-price,
-      #advanced-filter-panel[data-mobile-open="alcohol"] #filter-sec-type,
-      #advanced-filter-panel[data-mobile-open="alcohol"] #filter-sec-color,
-      #advanced-filter-panel[data-mobile-open="alcohol"] #mobile-filter-done-bar {
-        display: none;
-      }
-      #advanced-filter-panel[data-mobile-open="type"] #filter-sec-price,
-      #advanced-filter-panel[data-mobile-open="type"] #filter-sec-alcohol,
-      #advanced-filter-panel[data-mobile-open="type"] #filter-sec-color,
-      #advanced-filter-panel[data-mobile-open="type"] #mobile-filter-done-bar {
-        display: none;
-      }
-      #advanced-filter-panel[data-mobile-open="color"] #filter-sec-price,
-      #advanced-filter-panel[data-mobile-open="color"] #filter-sec-alc-type-grid,
-      #advanced-filter-panel[data-mobile-open="color"] #mobile-filter-done-bar {
-        display: none;
-      }
-      #advanced-filter-panel[data-mobile-open="color"] #filter-sec-color {
-        border-top: none;
-        padding-top: 0;
-      }
-      #advanced-filter-panel:not([data-mobile-open="all"]) #active-filter-chips {
-        display: none !important;
-      }
+    /* TỐI ƯU BỘ LỌC DẠNG XỔ XUỐNG GỌN GÀNG CHO CẢ MÁY TÍNH & ĐIỆN THOẠI */
+    #advanced-filter-panel[data-mobile-open=""] #advanced-filter-body {
+      display: none;
+    }
+    #advanced-filter-panel:not([data-mobile-open=""]) #advanced-filter-body {
+      display: block;
+      animation: mobileDropIn 0.18s ease-out;
+    }
+    #advanced-filter-panel[data-mobile-open="price"] #filter-sec-right-col {
+      display: none;
+    }
+    #advanced-filter-panel[data-mobile-open="price"] #filter-sec-price {
+      grid-column: span 12 / span 12;
+      border-right: none;
+      padding-right: 0;
+    }
+    #advanced-filter-panel[data-mobile-open="alcohol"] #filter-sec-price,
+    #advanced-filter-panel[data-mobile-open="alcohol"] #filter-sec-type,
+    #advanced-filter-panel[data-mobile-open="alcohol"] #filter-sec-color,
+    #advanced-filter-panel[data-mobile-open="alcohol"] #mobile-filter-done-bar {
+      display: none;
+    }
+    #advanced-filter-panel[data-mobile-open="alcohol"] #filter-sec-right-col,
+    #advanced-filter-panel[data-mobile-open="type"] #filter-sec-right-col,
+    #advanced-filter-panel[data-mobile-open="color"] #filter-sec-right-col {
+      grid-column: span 12 / span 12;
+    }
+    #advanced-filter-panel[data-mobile-open="type"] #filter-sec-price,
+    #advanced-filter-panel[data-mobile-open="type"] #filter-sec-alcohol,
+    #advanced-filter-panel[data-mobile-open="type"] #filter-sec-color,
+    #advanced-filter-panel[data-mobile-open="type"] #mobile-filter-done-bar {
+      display: none;
+    }
+    #advanced-filter-panel[data-mobile-open="color"] #filter-sec-price,
+    #advanced-filter-panel[data-mobile-open="color"] #filter-sec-alc-type-grid,
+    #advanced-filter-panel[data-mobile-open="color"] #mobile-filter-done-bar {
+      display: none;
+    }
+    #advanced-filter-panel[data-mobile-open="color"] #filter-sec-color {
+      border-top: none;
+      padding-top: 0;
+    }
+    #advanced-filter-panel:not([data-mobile-open="all"]) #active-filter-chips {
+      display: none !important;
     }
   </style>
 </head>
@@ -1201,99 +1209,74 @@
 
   <!-- BỘ LỌC VÀ DANH MỤC SẢN PHẨM (TỐI ƯU KHOẢNG CÁCH GỌN GÀNG, LƯỚT 1 NHỊP LÀ THẤY NGAY GIỎ QUÀ) -->
   <section id="san-pham" class="pt-2 sm:pt-6 pb-12 sm:pb-20 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-    <!-- BỘ LỌC PHÂN KHÚC GIÁ -->
-    <div id="intro-reveal-box" class="text-center max-w-4xl mx-auto mb-3 sm:mb-5 px-2 sm:px-6 pt-1">
-      <div class="flex flex-wrap items-stretch justify-center gap-1.5 sm:gap-3 mt-1 sm:mt-2">
-        <button onclick="filterProducts('all')" class="filter-btn active flex flex-col items-center justify-center px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-tet-red text-white shadow-sm leading-tight" data-category="all">
+    <!-- BỘ LỌC PHÂN KHÚC GIÁ (1 HÀNG GỌN GÀNG TRÊN CẢ MÁY TÍNH & ĐIỆN THOẠI) -->
+    <div id="intro-reveal-box" class="text-center max-w-7xl mx-auto mb-3 sm:mb-4 pt-1">
+      <div class="flex items-stretch justify-start lg:justify-center flex-nowrap overflow-x-auto no-scrollbar gap-1.5 sm:gap-2.5 mt-1 pb-1">
+        <button onclick="filterProducts('all')" class="filter-btn active flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-tet-red text-white shadow-sm leading-tight" data-category="all">
           <span>Tất Cả Mẫu</span>
           <span class="text-[10px] sm:text-[11px] font-normal opacity-80 mt-0.5">125 mẫu</span>
         </button>
-        <button onclick="filterProducts('duoi-600k')" class="filter-btn flex flex-col items-center justify-center px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="duoi-600k">
+        <button onclick="filterProducts('duoi-600k')" class="filter-btn flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="duoi-600k">
           <span><span class="hidden sm:inline">Giỏ Quà </span>Bình Dân</span>
           <span class="text-[10px] sm:text-[11px] font-medium opacity-75 mt-0.5">&lt; 500K</span>
         </button>
-        <button onclick="filterProducts('600k-1200k')" class="filter-btn flex flex-col items-center justify-center px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="600k-1200k">
+        <button onclick="filterProducts('600k-1200k')" class="filter-btn flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="600k-1200k">
           <span><span class="hidden sm:inline">Giỏ Quà </span>Sang Trọng</span>
           <span class="text-[10px] sm:text-[11px] font-medium opacity-75 mt-0.5">500K – 800K</span>
         </button>
-        <button onclick="filterProducts('cao-cap')" class="filter-btn flex flex-col items-center justify-center px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="cao-cap">
+        <button onclick="filterProducts('cao-cap')" class="filter-btn flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="cao-cap">
           <span><span class="hidden sm:inline">Giỏ Quà </span>Cao Cấp</span>
           <span class="text-[10px] sm:text-[11px] font-medium opacity-75 mt-0.5">800K – 1 triệu</span>
         </button>
-        <button onclick="filterProducts('hop-ep-kim')" class="filter-btn flex flex-col items-center justify-center px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="hop-ep-kim">
+        <button onclick="filterProducts('hop-ep-kim')" class="filter-btn flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="hop-ep-kim">
           <span>Hộp Ép Kim Cao Cấp</span>
           <span class="text-[10px] sm:text-[11px] font-medium opacity-75 mt-0.5">Ép kim 2027</span>
         </button>
-        <button onclick="filterProducts('thuong-hang')" class="filter-btn flex flex-col items-center justify-center px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="thuong-hang">
+        <button onclick="filterProducts('thuong-hang')" class="filter-btn flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="thuong-hang">
           <span><span class="hidden sm:inline">Giỏ Quà </span>Thượng Hạng</span>
           <span class="text-[10px] sm:text-[11px] font-medium opacity-75 mt-0.5">&gt; 1 triệu</span>
         </button>
       </div>
     </div>
 
-    <!-- BỘ LỌC NÂNG CAO: GIÁ (NHẬP TAY & CHỌN NHANH), THÀNH PHẦN, MÀU SẮC, PHÂN LOẠI -->
+    <!-- BỘ LỌC NÂNG CAO: THANH PILL GỌN 1 HÀNG BẤM XỔ XUỐNG TỪNG MỤC (CHUNG CHO CẢ MÁY TÍNH & ĐIỆN THOẠI) -->
     <div id="advanced-filter-panel" data-mobile-open="" class="mb-4 sm:mb-6 bg-white/95 backdrop-blur-sm rounded-2xl sm:rounded-3xl border border-amber-200/90 shadow-sm overflow-hidden">
-      <!-- GIAO DIỆN ĐIỆN THOẠI: THANH PILL GỌN GÀNG BẤM XỔ XUỐNG TỪNG MỤC -->
-      <div id="mobile-filter-bar" class="md:hidden">
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar px-3 pt-2.5 pb-2">
-          <button id="m-pill-all" type="button" onclick="toggleMobileFilter('all')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 shadow-xs active:scale-95 transition">
+      <div id="mobile-filter-bar" class="md:flex md:items-center md:justify-between md:px-4 md:py-2.5 md:bg-gradient-to-r md:from-amber-50/70 md:via-white md:to-red-50/40">
+        <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar px-3 md:px-0 pt-2.5 md:pt-0 pb-2 md:pb-0">
+          <button id="m-pill-all" type="button" onclick="toggleMobileFilter('all')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-400 shadow-xs active:scale-95 transition">
             <i class="fa-solid fa-sliders text-[11px] text-tet-red"></i>
             <span>Lọc</span>
             <span id="m-pill-all-badge" class="hidden min-w-[16px] h-4 px-1 rounded-full bg-tet-red text-white text-[10px] font-bold items-center justify-center">0</span>
           </button>
-          <button id="m-pill-price" type="button" onclick="toggleMobileFilter('price')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 shadow-xs active:scale-95 transition">
+          <button id="m-pill-price" type="button" onclick="toggleMobileFilter('price')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-400 shadow-xs active:scale-95 transition">
             <span id="m-pill-price-label">Khoảng giá</span>
             <i id="m-pill-price-icon" class="fa-solid fa-chevron-down text-[9px] opacity-70 transition-transform duration-200"></i>
           </button>
-          <button id="m-pill-color" type="button" onclick="toggleMobileFilter('color')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 shadow-xs active:scale-95 transition">
+          <button id="m-pill-color" type="button" onclick="toggleMobileFilter('color')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-400 shadow-xs active:scale-95 transition">
             <span id="m-pill-color-label" class="inline-flex items-center gap-1.5">Màu sắc</span>
             <i id="m-pill-color-icon" class="fa-solid fa-chevron-down text-[9px] opacity-70 transition-transform duration-200"></i>
           </button>
-          <button id="m-pill-alcohol" type="button" onclick="toggleMobileFilter('alcohol')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 shadow-xs active:scale-95 transition">
+          <button id="m-pill-alcohol" type="button" onclick="toggleMobileFilter('alcohol')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-400 shadow-xs active:scale-95 transition">
             <span id="m-pill-alcohol-label">Thành phần</span>
             <i id="m-pill-alcohol-icon" class="fa-solid fa-chevron-down text-[9px] opacity-70 transition-transform duration-200"></i>
           </button>
-          <button id="m-pill-type" type="button" onclick="toggleMobileFilter('type')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 shadow-xs active:scale-95 transition">
+          <button id="m-pill-type" type="button" onclick="toggleMobileFilter('type')" class="flex-shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-400 shadow-xs active:scale-95 transition">
             <span id="m-pill-type-label">Hộp / Giỏ</span>
             <i id="m-pill-type-icon" class="fa-solid fa-chevron-down text-[9px] opacity-70 transition-transform duration-200"></i>
           </button>
         </div>
-        <div class="flex items-center justify-between px-3.5 pb-2 pt-0.5 text-[11px] border-t border-stone-100/80 bg-stone-50/40">
-          <span id="mobile-filter-result-count" class="font-semibold text-stone-600">
-            125 / 125 mẫu
-          </span>
-          <button id="mobile-reset-filters-btn" type="button" onclick="resetAllFilters()" class="hidden inline-flex items-center gap-1 text-[11px] font-semibold text-tet-red">
+        <div class="flex items-center justify-between md:justify-end gap-2.5 px-3.5 md:px-0 pb-2 md:pb-0 pt-0.5 md:pt-0 text-[11px] sm:text-xs border-t md:border-t-0 border-stone-100/80 bg-stone-50/40 md:bg-transparent flex-shrink-0">
+          <button id="mobile-reset-filters-btn" type="button" onclick="resetAllFilters()" class="hidden inline-flex items-center gap-1 text-[11px] sm:text-xs font-semibold text-tet-red hover:text-white bg-red-50 hover:bg-tet-red border border-red-200 px-2.5 py-0.5 md:py-1 rounded-full transition">
             <i class="fa-solid fa-rotate-left text-[10px]"></i>
             <span>Xóa lọc</span>
           </button>
-        </div>
-      </div>
-
-      <!-- GIAO DIỆN MÁY TÍNH: Thanh tiêu đề bộ lọc (bấm trực tiếp để mở/thu gọn) -->
-      <div onclick="toggleAdvancedFilter()" class="hidden md:flex flex-wrap items-center justify-between gap-2 px-3.5 sm:px-5 py-2.5 sm:py-3 bg-gradient-to-r from-amber-50/90 via-white to-red-50/60 hover:from-amber-100/80 transition cursor-pointer select-none">
-        <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
-          <span class="w-7 h-7 rounded-xl bg-tet-red text-amber-200 flex items-center justify-center text-xs shadow-sm flex-shrink-0">
-            <i class="fa-solid fa-sliders"></i>
-          </span>
-          <span class="font-bold text-xs sm:text-sm text-tet-darkred tracking-tight">Bộ Lọc Tìm Nhanh</span>
-          <span class="hidden sm:inline text-[11px] text-stone-500 font-medium">(Khoảng giá · Rượu · Màu sắc · Hộp/Giỏ)</span>
-          <span id="filter-result-count" class="text-[11px] sm:text-xs font-semibold text-tet-red bg-red-50 border border-red-200/80 px-2.5 py-0.5 rounded-full">
+          <span id="mobile-filter-result-count" class="font-semibold text-stone-600 md:text-tet-red md:bg-red-50 md:border md:border-red-200/80 md:px-3 md:py-1 md:rounded-full">
             Hiển thị 125 / 125 mẫu
           </span>
         </div>
-        <div class="flex items-center gap-2">
-          <button id="reset-filters-btn" type="button" onclick="event.stopPropagation(); resetAllFilters()" class="hidden inline-flex items-center gap-1 text-[11px] sm:text-xs font-semibold text-tet-red hover:text-white bg-red-50 hover:bg-tet-red border border-red-200 px-2.5 py-1 rounded-full transition">
-            <i class="fa-solid fa-rotate-left text-[10px]"></i>
-            <span>Xóa bộ lọc</span>
-          </button>
-          <button id="toggle-filter-btn" type="button" onclick="event.stopPropagation(); toggleAdvancedFilter()" class="inline-flex items-center gap-1 text-[11px] sm:text-xs font-semibold text-tet-darkred hover:text-white bg-amber-50 hover:bg-tet-red border border-amber-300/90 hover:border-tet-red px-3 py-1 rounded-full transition">
-            <span id="toggle-filter-label">Thu gọn</span>
-            <i id="toggle-filter-icon" class="fa-solid fa-chevron-up text-[10px] transition-transform duration-200"></i>
-          </button>
-        </div>
       </div>
 
-      <!-- Nội dung bộ lọc (máy tính mở sẵn; điện thoại chỉ xổ xuống đúng mục vừa bấm) -->
+      <!-- Nội dung bộ lọc xổ xuống đúng mục vừa bấm -->
       <div id="advanced-filter-body" class="p-3.5 sm:p-5 border-t border-amber-100/90">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
 
@@ -1425,12 +1408,12 @@
         <!-- Thanh hiển thị các điều kiện lọc đang bật -->
         <div id="active-filter-chips" class="hidden flex-wrap items-center gap-1.5 mt-3.5 pt-3 border-t border-stone-100"></div>
 
-        <!-- Nút xác nhận / đóng nhanh trên điện thoại (cho mục Giá sỉ và Lọc tất cả) -->
-        <div id="mobile-filter-done-bar" class="md:hidden flex items-center justify-between gap-2 mt-3.5 pt-3 border-t border-stone-100">
+        <!-- Nút xác nhận / đóng nhanh (cho mục Khoảng giá và Lọc tất cả) -->
+        <div id="mobile-filter-done-bar" class="flex items-center justify-between md:justify-end gap-2 mt-3.5 pt-3 border-t border-stone-100">
           <button type="button" onclick="resetAllFilters()" class="px-3.5 py-2 rounded-xl text-xs font-semibold text-stone-600 bg-stone-100 hover:bg-stone-200 transition">
             Đặt lại
           </button>
-          <button id="mobile-apply-btn" type="button" onclick="closeMobileFilter()" class="flex-1 px-4 py-2 rounded-xl text-xs font-bold bg-tet-red text-white shadow-sm active:scale-[0.99] transition">
+          <button id="mobile-apply-btn" type="button" onclick="closeMobileFilter()" class="flex-1 md:flex-none px-5 py-2 rounded-xl text-xs font-bold bg-tet-red hover:bg-tet-darkred text-white shadow-sm active:scale-[0.99] transition">
             Xem 125 mẫu
           </button>
         </div>
@@ -6059,15 +6042,14 @@
 
       if (typeof visibleCount === 'number' && typeof totalCount === 'number') {
         const mCount = document.getElementById('mobile-filter-result-count');
-        if (mCount) mCount.textContent = visibleCount + ' / ' + totalCount + ' mẫu';
+        if (mCount) mCount.textContent = 'Hiển thị ' + visibleCount + ' / ' + totalCount + ' mẫu';
         const applyBtn = document.getElementById('mobile-apply-btn');
         if (applyBtn) applyBtn.textContent = 'Xem ' + visibleCount + ' mẫu';
       }
     }
 
-    // Bấm ra ngoài bộ lọc trên điện thoại thì tự đóng hộp xổ xuống
+    // Bấm ra ngoài bộ lọc thì tự đóng hộp xổ xuống (cả máy tính & điện thoại)
     document.addEventListener('click', (e) => {
-      if (window.innerWidth >= 768) return;
       const panel = document.getElementById('advanced-filter-panel');
       if (panel && panel.getAttribute('data-mobile-open') && !panel.contains(e.target)) {
         closeMobileFilter();
@@ -6079,7 +6061,7 @@
       updatePillGroup('.alcohol-filter-btn', 'data-filter-alcohol', filterState.alcohol);
       applyAllFilters();
       const panel = document.getElementById('advanced-filter-panel');
-      if (window.innerWidth < 768 && panel && panel.getAttribute('data-mobile-open') === 'alcohol') {
+      if (panel && panel.getAttribute('data-mobile-open') === 'alcohol') {
         closeMobileFilter();
       }
     }
@@ -6089,7 +6071,7 @@
       updatePillGroup('.type-filter-btn', 'data-filter-type', filterState.type);
       applyAllFilters();
       const panel = document.getElementById('advanced-filter-panel');
-      if (window.innerWidth < 768 && panel && panel.getAttribute('data-mobile-open') === 'type') {
+      if (panel && panel.getAttribute('data-mobile-open') === 'type') {
         closeMobileFilter();
       }
     }
@@ -6099,7 +6081,7 @@
       updatePillGroup('.color-filter-btn', 'data-filter-color', filterState.color);
       applyAllFilters();
       const panel = document.getElementById('advanced-filter-panel');
-      if (window.innerWidth < 768 && panel && panel.getAttribute('data-mobile-open') === 'color') {
+      if (panel && panel.getAttribute('data-mobile-open') === 'color') {
         closeMobileFilter();
       }
     }
