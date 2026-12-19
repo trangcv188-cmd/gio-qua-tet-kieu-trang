@@ -433,7 +433,7 @@
           <div class="absolute left-0 top-full pt-1 w-80 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 shadow-2xl">
             <div class="bg-white rounded-2xl border border-stone-200/90 py-2 shadow-xl ring-1 ring-black/5 overflow-hidden max-h-96 overflow-y-auto">
               <div class="px-4 py-2 text-[10px] font-bold text-stone-400 uppercase tracking-wider border-b border-stone-100 bg-stone-50/50">
-                32 Mẫu Giỏ Quà Sang Trọng (500K - 800K)
+                33 Mẫu Giỏ Quà Sang Trọng (500K - 800K)
               </div>
               <a href="#product-st-ge25" onclick="goToProduct('st-ge25')" class="flex items-center gap-3 px-4 py-2.5 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
                 <img src="images/st-ge25-song-sac-chieu-tai.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
@@ -467,6 +467,13 @@
                 <img src="images/st9-xuan-tan-phat.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
                 <div>
                   <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">XUÂN TẤN PHÁT (ST9)</div>
+                  <div class="text-[11px] text-tet-red font-semibold mt-0.5">619.000đ <span class="text-stone-400 font-normal">| Sỉ 599K</span></div>
+                </div>
+              </a>
+              <a href="#product-st-ge47" onclick="goToProduct('st-ge47')" class="flex items-center gap-3 px-4 py-2.5 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
+                <img src="images/st-ge47-nguyet-sac-khai-xuan.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
+                <div>
+                  <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">NGUYỆT SẮC KHAI XUÂN (GE47)</div>
                   <div class="text-[11px] text-tet-red font-semibold mt-0.5">619.000đ <span class="text-stone-400 font-normal">| Sỉ 599K</span></div>
                 </div>
               </a>
@@ -1256,7 +1263,7 @@
       <div class="flex items-stretch justify-start lg:justify-center flex-nowrap overflow-x-auto no-scrollbar gap-1.5 sm:gap-2.5 mt-1 pb-1">
         <button onclick="filterProducts('all')" class="filter-btn active flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-tet-red text-white shadow-sm leading-tight" data-category="all">
           <span>Tất Cả Mẫu</span>
-          <span class="text-[10px] sm:text-[11px] font-normal opacity-80 mt-0.5">131 mẫu</span>
+          <span class="text-[10px] sm:text-[11px] font-normal opacity-80 mt-0.5">132 mẫu</span>
         </button>
         <button onclick="filterProducts('duoi-600k')" class="filter-btn flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="duoi-600k">
           <span><span class="hidden sm:inline">Giỏ Quà </span>Bình Dân</span>
@@ -1313,7 +1320,7 @@
             <span>Xóa lọc</span>
           </button>
           <span id="mobile-filter-result-count" class="font-semibold text-stone-600 md:text-tet-red md:bg-red-50 md:border md:border-red-200/80 md:px-3 md:py-1 md:rounded-full">
-            Hiển thị 131 / 131 mẫu
+            Hiển thị 132 / 132 mẫu
           </span>
         </div>
       </div>
@@ -1456,7 +1463,7 @@
             Đặt lại
           </button>
           <button id="mobile-apply-btn" type="button" onclick="closeMobileFilter()" class="flex-1 md:flex-none px-5 py-2 rounded-xl text-xs font-bold bg-tet-red hover:bg-tet-darkred text-white shadow-sm active:scale-[0.99] transition">
-            Xem 131 mẫu
+            Xem 132 mẫu
           </button>
         </div>
       </div>
@@ -2443,6 +2450,36 @@
         <div class="p-3.5 sm:p-4 text-center flex-1 flex flex-col justify-between bg-white">
           <h3 class="font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-tet-red transition leading-snug">
             XUÂN TẤN PHÁT
+          </h3>
+          <div class="mt-2.5 pt-2 border-t border-stone-100 space-y-1">
+            <div class="text-xs text-stone-600">
+              Giá lẻ: <strong class="text-stone-900 font-bold text-xs sm:text-sm">619.000đ</strong>
+            </div>
+            <div class="text-xs font-bold text-tet-red">
+              Giá sỉ: <span class="text-sm sm:text-base font-extrabold">599.000đ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ST-GE47: NGUYỆT SẮC KHAI XUÂN (SANG TRỌNG - MÃ GE47) -->
+      <div id="product-st-ge47" onclick="openModalSTGE47()" class="product-card bg-white rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group cursor-pointer" data-category="600k-1200k" data-price="599000" data-alcohol="co-ruou" data-color="vang,xanh-duong,do" data-type="gio-qua">
+        <div class="relative overflow-hidden aspect-[4/5] bg-stone-200 flex items-center justify-center">
+          <img src="images/st-ge47-nguyet-sac-khai-xuan.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-125 blur-xl opacity-90">
+          <img src="images/st-ge47-nguyet-sac-khai-xuan.jpg" alt="NGUYỆT SẮC KHAI XUÂN - Mã GE47" style="-webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 6%, black 94%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, black 6%, black 94%, transparent 100%);" class="relative z-[1] w-full h-auto transition duration-500 group-hover:scale-105">
+          <!-- Nhãn Mới & Mã SP trên góc trái -->
+          <div class="absolute top-2.5 left-2.5 z-10 flex flex-col gap-1">
+            <span class="bg-red-700 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow">Mới</span>
+            <span class="bg-amber-400 text-tet-darkred text-[10px] font-extrabold px-2 py-0.5 rounded shadow">Mã GE47</span>
+          </div>
+          <!-- Badge 6 ảnh -->
+          <span class="absolute bottom-2 right-2 z-10 bg-stone-900/80 backdrop-blur-sm text-white text-[10px] font-medium px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
+            <i class="fa-solid fa-images text-amber-300"></i> 6 ảnh
+          </span>
+        </div>
+        <div class="p-3.5 sm:p-4 text-center flex-1 flex flex-col justify-between bg-white">
+          <h3 class="font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-tet-red transition leading-snug">
+            NGUYỆT SẮC KHAI XUÂN
           </h3>
           <div class="mt-2.5 pt-2 border-t border-stone-100 space-y-1">
             <div class="text-xs text-stone-600">
@@ -5275,7 +5312,7 @@
         </a>
         <button onclick="resetAllFilters()" class="inline-flex items-center gap-1.5 bg-stone-100 hover:bg-stone-200 text-stone-700 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full transition">
           <i class="fa-solid fa-rotate-left text-xs"></i>
-          <span>Xem tất cả 131 mẫu sẵn có</span>
+          <span>Xem tất cả 132 mẫu sẵn có</span>
         </button>
       </div>
     </div>
@@ -10432,6 +10469,62 @@
         <div class="mb-3 text-xs text-amber-900 bg-amber-50 px-3 py-2 rounded-lg border border-amber-200/70 space-y-1">
           <div class="font-bold">🎁 Điểm nhấn đẳng cấp:</div>
           <div class="font-medium text-amber-950/90">• Thiết kế hộp cứng cáp, họa tiết ép kim tinh xảo mang đậm sắc xuân.</div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
+              <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-stone-200/80 text-xs text-stone-600 flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
+          <span>🌸 Kèm phụ kiện trang trí 🌸</span>
+        </div>
+      `;
+
+      renderModalThumbnails();
+      document.getElementById('product-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Hàm mở chi tiết Giỏ Quà Sang Trọng Nguyệt Sắc Khai Xuân (Mã: GE47)
+    function openModalSTGE47() {
+      currentModalImages = [
+        'images/st-ge47-nguyet-sac-khai-xuan.jpg',
+        'images/st-ge47-detail-1.jpg',
+        'images/st-ge47-detail-2.jpg',
+        'images/st-ge47-detail-3.jpg',
+        'images/st-ge47-detail-4.jpg',
+        'images/st-ge47-detail-5.jpg'
+      ];
+      currentImgIndex = 0;
+
+      document.getElementById('modal-code-badge').innerText = 'Mã GE47';
+      document.getElementById('modal-code-badge').className = 'bg-amber-400 text-tet-darkred text-[11px] font-extrabold px-2.5 py-0.5 rounded shadow-sm';
+      document.getElementById('modal-title').innerText = 'NGUYỆT SẮC KHAI XUÂN (MÃ GE47)';
+      document.getElementById('modal-price-retail').innerText = '619.000đ';
+      document.getElementById('modal-price-wholesale').innerText = '599.000đ';
+
+      const ingredients = [
+        'Bánh Quy Bơ Aurora',
+        'Nho Khô Ấn Độ Đbent',
+        'Rượu Vang Nội Materia',
+        'Túi Mèo Kẹo Dẻo',
+        'Bánh Khoai Tây Slide (kê rượu)',
+        'Bánh Quy Pamela',
+        'Bánh Soda Cracker 99 Health',
+        'Socola Barrfula Tim 8 Viên',
+        'Bánh Xốp Nhân Kem Seicado',
+        'Bánh Quy Dmaxx'
+      ];
+
+      const listContainer = document.getElementById('modal-ingredients-list');
+      listContainer.innerHTML = `
+        <div class="mb-3 text-xs text-amber-900 bg-amber-50 px-3 py-2 rounded-lg border border-amber-200/70 space-y-1">
+          <div class="font-bold">🎁 Giỏ Quà Sang Trọng Nguyệt Sắc Khai Xuân (10 món đầy đặn – 3 tone màu tùy chọn Đỏ • Vàng • Xanh):</div>
+          <div class="font-medium text-amber-950/90">• Khay trăng khuyết nghệ thuật 3 phiên bản (Đỏ Sơn Thủy • Vàng Hoa Mai • Xanh Hoa Lam) đồng bộ màu bánh kẹo, nổi bật cùng Rượu Vang Nội Materia, Socola Barrfula Tim 8 viên, bánh quy bơ Aurora và Túi Mèo kẹo dẻo chiêu tài.</div>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
           ${ingredients.map((item, idx) => `
