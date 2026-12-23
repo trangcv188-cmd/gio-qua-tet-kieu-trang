@@ -293,7 +293,7 @@
                 </div>
               </a>
               <a href="#product-bd5" onclick="goToProduct('bd5')" class="flex items-center gap-3 px-4 py-3 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
-                <img src="images/bd5-detail-2.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
+                <img src="images/bd5-cat-tuong.jpg?v=bd5-3" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
                 <div>
                   <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">TẾT CÁT TƯỜNG (BD5)</div>
                   <div class="text-[11px] text-tet-red font-semibold mt-0.5">359.000đ <span class="text-stone-400 font-normal">| Sỉ 329K</span></div>
@@ -1817,7 +1817,7 @@
       <!-- SP 2: TẾT CÁT TƯỜNG (MÃ BD5) -->
       <div id="product-bd5" onclick="openModalBD5()" class="product-card bg-white rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group cursor-pointer" data-category="duoi-600k" data-price="329000" data-alcohol="khong-ruou" data-color="vang" data-type="gio-qua">
         <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
-          <img src="images/bd5-detail-2.jpg" alt="TẾT CÁT TƯỜNG - Mã BD5" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+          <img src="images/bd5-cat-tuong.jpg?v=bd5-3" alt="TẾT CÁT TƯỜNG - Mã BD5" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
           <!-- Nhãn Hot & Mã SP trên góc trái -->
           <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
             <span class="bg-red-700 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow">Mới</span>
@@ -6853,11 +6853,11 @@
     // Hàm mở chi tiết Giỏ Quà Tết Cát Tường (Mã: BD5)
     function openModalBD5() {
       currentModalImages = [
+        'images/bd5-cat-tuong.jpg?v=bd5-3',
         'images/bd5-detail-2.jpg',
         'images/bd5-detail-1.jpg',
         'images/bd5-detail-3.jpg',
-        'images/bd5-detail-4.jpg',
-        'images/bd5-cat-tuong.jpg?v=bd5-2'
+        'images/bd5-detail-4.jpg'
       ];
       currentImgIndex = 0;
 
@@ -6869,7 +6869,7 @@
 
       const ingredients = [
         'Hộp bánh Goody nhân mứt xoài hãng Bibica',
-        '2 Hộp bánh hara chống đế',
+        '2 Hộp bánh Hura chống đế',
         '3 Hủ yến sào Khánh Hòa',
         'Hộp bánh Malkist',
         'Hộp bánh bông lan cuộn kem Hura',
@@ -6880,8 +6880,9 @@
 
       const listContainer = document.getElementById('modal-ingredients-list');
       listContainer.innerHTML = `
-        <div class="mb-2.5 text-xs font-bold text-amber-900 bg-amber-50 px-2.5 py-1.5 rounded-lg border border-amber-200/70 flex items-center gap-1.5">
-          <span>🎁 Giỏ Quà Thuyền Vàng Cát Tường 9 món cao cấp:</span>
+        <div class="mb-2.5 text-xs font-bold text-amber-900 bg-amber-50 px-2.5 py-1.5 rounded-lg border border-amber-200/70 space-y-0.5">
+          <div>🎁 Giỏ Quà Thuyền Vàng Cát Tường (8 nhóm món đầy đặn — mẫu mới dùng bánh bông lan Hura):</div>
+          <div class="font-normal text-[11px] text-amber-900/90">• Ảnh bìa đầu tiên là phiên bản mới nhất đúng theo thành phần bên dưới (các ảnh góc chụp phụ phía sau tham khảo form giỏ).</div>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
           ${ingredients.map((item, idx) => `
