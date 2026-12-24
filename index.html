@@ -576,7 +576,7 @@
                 </div>
               </a>
               <a href="#product-st3" onclick="goToProduct('st3')" class="flex items-center gap-3 px-4 py-2.5 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
-                <img src="images/st3-hoang-kim-phu-quy.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
+                <img src="images/st3-hoang-kim-phu-quy.jpg?v=st3-2" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
                 <div>
                   <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">HOÀNG KIM PHÚ QUÝ (ST3)</div>
                   <div class="text-[11px] text-tet-red font-semibold mt-0.5">699.000đ <span class="text-stone-400 font-normal">| Sỉ 679K</span></div>
@@ -2919,14 +2919,14 @@
       <!-- ST3: HOÀNG KIM PHÚ QUÝ -->
       <div id="product-st3" onclick="openModalST3()" class="product-card bg-white rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group cursor-pointer" data-category="600k-1200k" data-price="679000" data-alcohol="co-ruou" data-color="do" data-type="gio-qua">
         <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
-          <img src="images/st3-hoang-kim-phu-quy.jpg" alt="HOÀNG KIM PHÚ QUÝ - Mã ST3" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+          <img src="images/st3-hoang-kim-phu-quy.jpg?v=st3-2" alt="HOÀNG KIM PHÚ QUÝ - Mã ST3" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
           <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
             <span class="bg-red-700 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow">Hot</span>
             <span class="bg-amber-400 text-tet-darkred text-[10px] font-extrabold px-2 py-0.5 rounded shadow">Mã ST3</span>
           </div>
-          <!-- Badge 4 góc chụp -->
+          <!-- Badge 5 góc chụp -->
           <span class="absolute bottom-2 right-2 bg-stone-900/80 backdrop-blur-sm text-white text-[10px] font-medium px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
-            <i class="fa-solid fa-images text-amber-300"></i> 4 ảnh
+            <i class="fa-solid fa-images text-amber-300"></i> 5 ảnh
           </span>
         </div>
         <div class="p-3.5 sm:p-4 text-center flex-1 flex flex-col justify-between bg-white">
@@ -11179,10 +11179,11 @@
     // Hàm mở chi tiết Giỏ Quà Hoàng Kim Phú Quý (Mã: ST3)
     function openModalST3() {
       currentModalImages = [
-        'images/st3-hoang-kim-phu-quy.jpg',
+        'images/st3-hoang-kim-phu-quy.jpg?v=st3-2',
         'images/st3-detail-1.jpg',
         'images/st3-detail-2.jpg',
-        'images/st3-detail-3.jpg'
+        'images/st3-detail-3.jpg',
+        'images/st3-detail-4.jpg'
       ];
       currentImgIndex = 0;
 
