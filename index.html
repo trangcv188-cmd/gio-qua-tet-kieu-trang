@@ -213,7 +213,7 @@
           <div class="absolute left-0 top-full pt-1 w-72 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 shadow-2xl">
             <div class="bg-white rounded-2xl border border-stone-200/90 py-2 shadow-xl ring-1 ring-black/5 overflow-hidden max-h-96 overflow-y-auto">
               <div class="px-4 py-2 text-[10px] font-bold text-stone-400 uppercase tracking-wider border-b border-stone-100 bg-stone-50/50">
-                33 Mẫu Giỏ Quà Bình Dân (&lt; 500K)
+                34 Mẫu Giỏ Quà Bình Dân (&lt; 500K)
               </div>
               <a href="#product-bd18" onclick="goToProduct('bd18')" class="flex items-center gap-3 px-4 py-3 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
                 <img src="images/bd18-xuan-binh-an.jpg?v=bd18-2" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
@@ -332,6 +332,13 @@
                 <div>
                   <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">LINH DƯƠNG THƯỞNG CÁT (BD2)</div>
                   <div class="text-[11px] text-tet-red font-semibold mt-0.5">399.000đ <span class="text-stone-400 font-normal">| Sỉ 379K</span></div>
+                </div>
+              </a>
+              <a href="#product-tt04" onclick="goToProduct('tt04')" class="flex items-center gap-3 px-4 py-3 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
+                <img src="images/tt04-ngoc-luc-doan-vien.jpg" class="w-10 h-10 rounded-lg object-cover border border-stone-200 flex-shrink-0 group-hover/item:border-tet-red">
+                <div>
+                  <div class="font-bold text-xs text-stone-900 group-hover/item:text-tet-red">NGỌC LỤC ĐOÀN VIÊN (TT04)</div>
+                  <div class="text-[11px] text-tet-red font-semibold mt-0.5">429.000đ <span class="text-stone-400 font-normal">| Sỉ 409K</span></div>
                 </div>
               </a>
               <a href="#product-bd11" onclick="goToProduct('bd11')" class="flex items-center gap-3 px-4 py-3 hover:bg-red-50 hover:text-tet-red transition border-b border-stone-100/70 group/item">
@@ -1333,7 +1340,7 @@
       <div class="flex items-stretch justify-start lg:justify-center flex-nowrap overflow-x-auto no-scrollbar gap-1.5 sm:gap-2.5 mt-1 pb-1">
         <button onclick="filterProducts('all')" class="filter-btn active flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-tet-red text-white shadow-sm leading-tight" data-category="all">
           <span>Tất Cả Mẫu</span>
-          <span class="text-[10px] sm:text-[11px] font-normal opacity-80 mt-0.5">142 mẫu</span>
+          <span class="text-[10px] sm:text-[11px] font-normal opacity-80 mt-0.5">143 mẫu</span>
         </button>
         <button onclick="filterProducts('duoi-600k')" class="filter-btn flex-shrink-0 whitespace-nowrap flex flex-col items-center justify-center px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-2xl text-xs sm:text-sm font-semibold transition bg-white text-stone-700 hover:bg-stone-100 border border-stone-200 leading-tight" data-category="duoi-600k">
           <span><span class="hidden sm:inline">Giỏ Quà </span>Bình Dân</span>
@@ -1390,7 +1397,7 @@
             <span>Xóa lọc</span>
           </button>
           <span id="mobile-filter-result-count" class="font-semibold text-stone-600 md:text-tet-red md:bg-red-50 md:border md:border-red-200/80 md:px-3 md:py-1 md:rounded-full">
-            Hiển thị 142 / 142 mẫu
+            Hiển thị 143 / 143 mẫu
           </span>
         </div>
       </div>
@@ -1515,6 +1522,10 @@
                   <span class="w-3 h-3 rounded-full bg-blue-600 ring-1 ring-blue-800/30 flex-shrink-0"></span>
                   <span>Xanh dương</span>
                 </button>
+                <button type="button" onclick="setColorFilter('xanh-la')" data-filter-color="xanh-la" class="color-filter-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold bg-stone-50 hover:bg-emerald-50 text-stone-700 border border-stone-200 transition">
+                  <span class="w-3 h-3 rounded-full bg-emerald-500 ring-1 ring-emerald-700/30 flex-shrink-0"></span>
+                  <span>Xanh lá</span>
+                </button>
                 <button type="button" onclick="setColorFilter('hong')" data-filter-color="hong" class="color-filter-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold bg-stone-50 hover:bg-pink-50 text-stone-700 border border-stone-200 transition">
                   <span class="w-3 h-3 rounded-full bg-pink-400 ring-1 ring-pink-600/30 flex-shrink-0"></span>
                   <span>Hồng</span>
@@ -1533,7 +1544,7 @@
             Đặt lại
           </button>
           <button id="mobile-apply-btn" type="button" onclick="closeMobileFilter()" class="flex-1 md:flex-none px-5 py-2 rounded-xl text-xs font-bold bg-tet-red hover:bg-tet-darkred text-white shadow-sm active:scale-[0.99] transition">
-            Xem 142 mẫu
+            Xem 143 mẫu
           </button>
         </div>
       </div>
@@ -2029,6 +2040,34 @@
             </div>
             <div class="text-xs font-bold text-tet-red">
               Giá sỉ: <span class="text-sm sm:text-base font-extrabold">379.000đ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TT04: NGỌC LỤC ĐOÀN VIÊN (MÃ TT04) -->
+      <div id="product-tt04" onclick="openModalTT04()" class="product-card bg-white rounded-2xl overflow-hidden border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group cursor-pointer" data-category="duoi-600k" data-price="409000" data-alcohol="co-ruou" data-color="xanh-la" data-type="gio-qua">
+        <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
+          <img src="images/tt04-ngoc-luc-doan-vien.jpg" alt="NGỌC LỤC ĐOÀN VIÊN - Mã TT04" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+          <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
+            <span class="bg-red-700 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow">Mới</span>
+            <span class="bg-amber-400 text-tet-darkred text-[10px] font-extrabold px-2 py-0.5 rounded shadow">Mã TT04</span>
+          </div>
+          <!-- Badge 2 ảnh -->
+          <span class="absolute bottom-2 right-2 bg-stone-900/80 backdrop-blur-sm text-white text-[10px] font-medium px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
+            <i class="fa-solid fa-images text-amber-300"></i> 2 ảnh
+          </span>
+        </div>
+        <div class="p-3.5 sm:p-4 text-center flex-1 flex flex-col justify-between bg-white">
+          <h3 class="font-serif text-sm sm:text-base font-bold text-stone-900 group-hover:text-tet-red transition leading-snug">
+            NGỌC LỤC ĐOÀN VIÊN
+          </h3>
+          <div class="mt-2.5 pt-2 border-t border-stone-100 space-y-1">
+            <div class="text-xs text-stone-600">
+              Giá lẻ: <strong class="text-stone-900 font-bold text-xs sm:text-sm">429.000đ</strong>
+            </div>
+            <div class="text-xs font-bold text-tet-red">
+              Giá sỉ: <span class="text-sm sm:text-base font-extrabold">409.000đ</span>
             </div>
           </div>
         </div>
@@ -5669,7 +5708,7 @@
         </a>
         <button onclick="resetAllFilters()" class="inline-flex items-center gap-1.5 bg-stone-100 hover:bg-stone-200 text-stone-700 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full transition">
           <i class="fa-solid fa-rotate-left text-xs"></i>
-          <span>Xem tất cả 142 mẫu sẵn có</span>
+          <span>Xem tất cả 143 mẫu sẵn có</span>
         </button>
       </div>
     </div>
@@ -6620,6 +6659,7 @@
         'do': '<span class="w-2.5 h-2.5 rounded-full bg-red-600 inline-block"></span>Đỏ',
         'vang': '<span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span>Vàng',
         'xanh-duong': '<span class="w-2.5 h-2.5 rounded-full bg-blue-600 inline-block"></span>Xanh dương',
+        'xanh-la': '<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span>Xanh lá',
         'hong': '<span class="w-2.5 h-2.5 rounded-full bg-pink-400 inline-block"></span>Hồng'
       };
       if (colorLabel) {
@@ -6760,7 +6800,7 @@
         'hop-ep-kim': 'Hộp Ép Kim',
         'thuong-hang': 'Thượng Hạng'
       };
-      const colorLabels = { 'do': 'Màu Đỏ', 'vang': 'Màu Vàng', 'xanh-duong': 'Màu Xanh dương', 'hong': 'Màu Hồng' };
+      const colorLabels = { 'do': 'Màu Đỏ', 'vang': 'Màu Vàng', 'xanh-duong': 'Màu Xanh dương', 'xanh-la': 'Màu Xanh lá', 'hong': 'Màu Hồng' };
 
       if (filterState.category !== 'all') {
         chips.push({ label: 'Danh mục: ' + (catLabels[filterState.category] || filterState.category), action: "filterProducts('all')" });
@@ -8230,6 +8270,57 @@
         <div class="mb-3 text-xs text-amber-900 bg-amber-50 px-3 py-2 rounded-lg border border-amber-200/70 space-y-1">
           <div class="font-bold">🍷 Giỏ Quà Bình Dân Hoàng Kim Thịnh Vượng (8 món đầy đặn có rượu vang – Sắc vàng tài lộc):</div>
           <div class="font-medium text-amber-950/90">• Khay thuyền Tết Thịnh Vượng sắc vàng kim sang sáng trong phân khúc bình dân, đầy đủ rượu vang, bánh Malkist, Goody Chips, nho khô, socola trái tim và kẹo nơ.</div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
+          ${ingredients.map((item, idx) => `
+            <div class="flex items-start gap-2 text-stone-800">
+              <span class="w-5 h-5 mt-0.5 rounded-full bg-red-50 text-tet-red border border-red-200 text-[11px] font-bold flex items-center justify-center flex-shrink-0">${idx + 1}</span>
+              <span class="font-medium text-xs sm:text-sm leading-snug">${item}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-stone-200/80 text-xs text-stone-600 flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
+          <span>🌸 Kèm phụ kiện trang trí 🌸</span>
+        </div>
+      `;
+
+      renderModalThumbnails();
+      document.getElementById('product-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Hàm mở chi tiết Giỏ Quà Bình Dân Ngọc Lục Đoàn Viên (Mã: TT04)
+    function openModalTT04() {
+      currentModalImages = [
+        'images/tt04-ngoc-luc-doan-vien.jpg',
+        'images/tt04-detail-1.jpg'
+      ];
+      currentImgIndex = 0;
+
+      document.getElementById('modal-code-badge').innerText = 'Mã TT04';
+      document.getElementById('modal-code-badge').className = 'bg-amber-400 text-tet-darkred text-[11px] font-extrabold px-2.5 py-0.5 rounded shadow-sm';
+      document.getElementById('modal-title').innerText = 'NGỌC LỤC ĐOÀN VIÊN (MÃ TT04)';
+      document.getElementById('modal-price-retail').innerText = '429.000đ';
+      document.getElementById('modal-price-wholesale').innerText = '409.000đ';
+
+      const ingredients = [
+        '1 Hộp thanh gạo lứt hạt óc chó',
+        '1 Hộp bánh Tipo rau củ',
+        '1 Chai rượu vang',
+        '1 Mèo thần tài (kẹo)',
+        '1 Hộp trà mãng cầu',
+        '1 Hủ kẹo Chewy',
+        '1 Hộp Pocky matcha',
+        '1 Hộp bánh dừa Thái',
+        '1 Hộp Gooka quế'
+      ];
+
+      const listContainer = document.getElementById('modal-ingredients-list');
+      listContainer.innerHTML = `
+        <div class="mb-3 text-xs text-emerald-900 bg-emerald-50 px-3 py-2 rounded-lg border border-emerald-200/70 space-y-1">
+          <div class="font-bold">🌿 Giỏ Quà Bình Dân Ngọc Lục Đoàn Viên (9 món có rượu vang – Tone xanh lá tươi mát, độc lạ không đụng hàng):</div>
+          <div class="font-medium text-emerald-950/90">• Thiết kế khay Tết Đoàn Viên phối tone xanh lá trẻ trung, thanh mát với thanh gạo lứt hạt óc chó healthy, trà mãng cầu, Pocky matcha, bánh Tipo rau củ, bánh dừa Thái, kẹo mèo thần tài và chai rượu vang.</div>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
           ${ingredients.map((item, idx) => `
